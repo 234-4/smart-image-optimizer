@@ -1,8 +1,10 @@
 wrangler.jsonc
 .assetsignore
+.wrangler
 .commandcode
 README.md
 .git
 .github
 node_modules
 .env
+.gitignore
