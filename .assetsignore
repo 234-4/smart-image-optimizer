@@ -1,0 +1,8 @@
+wrangler.jsonc
+.assetsignore
+.commandcode
+README.md
+.git
+.github
+node_modules
+.env
