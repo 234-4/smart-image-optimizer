@@ -1,7 +1,7 @@
 const CACHE = 'optmizeimage-v6';
 const ASSETS = [
   '/',
-  '/index.html',
+  '/',
   '/css/main.css',
   '/css/compressor.css',
   '/js/app.js',
