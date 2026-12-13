@@ -5,3 +5,11 @@
 /compress-to-100kb /tools/compress-to-100kb 301
 /compress-to-200kb /tools/compress-to-200kb 301
 /compress-to-500kb /tools/compress-to-500kb 301
+
+/compress-png.html /tools/compress-png 301
+/resize-image.html /tools/resize-image 301
+/compress-jpg.html /tools/compress-jpg 301
+/jpg-to-webp.html /tools/jpg-to-webp 301
+/compress-to-100kb.html /tools/compress-to-100kb 301
+/compress-to-200kb.html /tools/compress-to-200kb 301
+/compress-to-500kb.html /tools/compress-to-500kb 301

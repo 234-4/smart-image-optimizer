@@ -1,4 +1,4 @@
-const CACHE = 'optmizeimage-v6';
+const CACHE = 'optmizeimage-v7';
 const ASSETS = [
   '/',
   '/',
@@ -39,7 +39,7 @@ self.addEventListener('fetch', event => {
           }
           return res;
         })
-        .catch(() => caches.match(req).then(r => r || caches.match('/index.html')))
+        .catch(() => caches.match(req).then(r => r || caches.match('/')))
     );
     return;
   }
