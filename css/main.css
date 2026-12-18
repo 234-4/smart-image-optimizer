@@ -14,3 +14,5 @@ main .tool-content a:hover,
 main .tool-content a:focus {
   color: #1244b0 !important;
 }
+
+main.shell[style] :is(p,li) a{color:var(--teal);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}main.shell[style] :is(p,li) a:hover{color:var(--coral)}
